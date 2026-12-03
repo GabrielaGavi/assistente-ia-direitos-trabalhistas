@@ -23,7 +23,7 @@ services:
       POSTGRES_DB: assistente_trabalhista
       POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
     ports:
-      - "5432:5432"
+      - "${POSTGRES_PORT:-5432}:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       # Executado apenas na primeira criacao do volume.

@@ -1,6 +1,7 @@
 """T023: contrato HTTP com app, services e PostgreSQL reais."""
 
 from collections.abc import AsyncIterator
+from secrets import token_urlsafe
 from uuid import UUID
 
 import pytest
@@ -8,6 +9,9 @@ from httpx import ASGITransport, AsyncClient
 from sqlalchemy import func, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
+from app.auth.models import User, UserRole
+from app.auth.security import create_access_token
+from app.auth.settings import get_auth_settings
 from app.documents.chunk_models import DocumentChunk
 from app.documents.models import Document, DocumentStatus
 from app.main import app
@@ -19,16 +23,28 @@ pytestmark = pytest.mark.integration
 
 
 @pytest.fixture
-async def client(session: AsyncSession) -> AsyncIterator[AsyncClient]:
+async def client(
+    session: AsyncSession, monkeypatch: pytest.MonkeyPatch
+) -> AsyncIterator[AsyncClient]:
     async def test_session() -> AsyncIterator[AsyncSession]:
         yield session
 
     previous = app.dependency_overrides.copy()
     app.dependency_overrides[get_session] = test_session
+    monkeypatch.setenv("JWT_SECRET_KEY", token_urlsafe(48))
+    get_auth_settings.cache_clear()
+    admin = User(
+        email="admin@example.org", password_hash="unused", name="Admin", role=UserRole.ADMIN
+    )
+    session.add(admin)
+    await session.flush()
+    token = create_access_token(admin.id, get_auth_settings())
     try:
         async with AsyncClient(transport=ASGITransport(app=app), base_url="http://test") as client:
+            client.headers["Authorization"] = f"Bearer {token}"
             yield client
     finally:
+        get_auth_settings.cache_clear()
         app.dependency_overrides.clear()
         app.dependency_overrides.update(previous)
 

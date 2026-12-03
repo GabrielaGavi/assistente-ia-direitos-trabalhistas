@@ -61,9 +61,13 @@ class RagService:
                 citations=[],
             )
 
-        contexto = "\n\n".join(
-            f"[{indice + 1}] {chunk.content}" for indice, chunk in enumerate(chunks)
-        )
+        referencias = []
+        for indice, chunk in enumerate(chunks, start=1):
+            meta = chunk.metadata_extra or {}
+            titulo = " ".join(filter(None, [meta.get("norma"), chunk.article]))
+            linhas = [titulo, *meta.get("contexto", []), chunk.content]
+            referencias.append(f"[{indice}] " + "\n".join(filter(None, linhas)))
+        contexto = "\n\n".join(referencias)
         resposta = await self._llm_provider.generate_answer(question, contexto)
 
         return RagAnswer(

@@ -5,6 +5,8 @@ e o tempo/memoria de carregar o modelo na primeira chamada (download unico do
 Hugging Face, depois cacheado em disco) e a latencia de inferencia por chunk.
 """
 
+from __future__ import annotations
+
 import asyncio
 from functools import lru_cache
 from typing import TYPE_CHECKING

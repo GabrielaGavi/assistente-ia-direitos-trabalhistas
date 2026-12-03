@@ -19,6 +19,7 @@ e evita que uma escolha deliberada seja desfeita por engano meses depois.
 | [0004](0004-banco-postgresql-para-testes-de-integracao.md) | Banco PostgreSQL para testes de integração | Aceita | 2026-10-11 |
 | [0005](0005-sqlalchemy-em-python-puro.md) | SQLAlchemy instalado em Python puro | Aceita | 2026-10-11 |
 | [0006](0006-login-opcional-e-conversa-anonima.md) | Login opcional e preservação da conversa anônima | Aceita | 2026-10-29 |
+| [0007](0007-base-legal-e-embeddings.md) | Indexação da legislação federal | Aceita | 2026-12-03 |
 
 ## Status possíveis
 
