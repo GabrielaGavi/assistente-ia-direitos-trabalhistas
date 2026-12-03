@@ -111,9 +111,23 @@ class DocumentRepository:
             .join(Document, Document.id == DocumentChunk.document_id)
             .where(*filtros)
             .order_by(DocumentChunk.embedding.cosine_distance(embedding))
-            .limit(limit)
+            .limit(limit * 5)
         )
-        return list(resultado)
+        # Incisos do mesmo artigo compartilham o caput. Reservar espaço para
+        # outros artigos evita que cinco incisos repitam a mesma evidência.
+        selecionados = []
+        repetidos = []
+        artigos = set()
+        for chunk in resultado:
+            chave = (chunk.document_id, chunk.article or chunk.id)
+            if chave in artigos:
+                repetidos.append(chunk)
+            else:
+                artigos.add(chave)
+                selecionados.append(chunk)
+                if len(selecionados) == limit:
+                    break
+        return (selecionados + repetidos)[:limit]
 
     async def list_documents(
         self,

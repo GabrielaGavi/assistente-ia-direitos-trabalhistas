@@ -109,7 +109,7 @@ flowchart TD
 O cronograma do projeto integrador está estruturado nas seguintes etapas:
 
 - [x] **Etapa 1:** Definição do escopo, caracterização do problema e público-alvo, levantamento de fontes confiáveis e estruturação inicial do repositório.
-- [ ] **Etapa 2:** Coleta, limpeza e preparação dos documentos legais para a base de conhecimento.
+- [x] **Etapa 2:** Base legal do MVP preparada com 12 normas oficiais, 80 artigos selecionados e 412 trechos para consulta. [Fontes e instruções de carga](docs/fontes-legais/README.md)
 - [ ] **Etapa 3:** Desenvolvimento do protótipo do componente de IA (mecanismo RAG, embeddings e geração via Groq).
 - [ ] **Etapa 4:** Desenvolvimento e integração do frontend e backend, implementação de testes automatizados e avaliações iniciais do modelo.
 - [ ] **Etapa 5:** Refinamento contínuo, ampliação da cobertura de testes e mitigação de alucinações/casos de borda.
@@ -172,6 +172,9 @@ uv sync --group dev
 # Aplica as migrations
 uv run alembic upgrade head
 
+# Carrega as fontes oficiais e disponibiliza os artigos para o chat
+uv run python -m scripts.ingest_legal_corpus --ativar
+
 # Verifica se está tudo certo
 uv run pytest
 
@@ -179,10 +182,9 @@ uv run pytest
 uv run uvicorn app.main:app --reload
 ```
 
-> Para usar classificação de documentos ou o RAG (Groq + embeddings + Supabase
-> Storage), preencha `GROQ_API_KEY`, `SUPABASE_URL` e
-> `SUPABASE_SERVICE_ROLE_KEY` no `backend/.env` — sem eles, o servidor sobe
-> normalmente, só essas funcionalidades específicas ficam indisponíveis.
+> Para gerar respostas no chat, preencha `GROQ_API_KEY` no `backend/.env`.
+> A busca nos artigos usa embeddings locais. O upload de arquivos para o Supabase
+> Storage usa `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY`.
 
 ### 4. Configurar o Frontend (Next.js / React)
 ```bash
