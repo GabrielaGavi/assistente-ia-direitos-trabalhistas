@@ -26,7 +26,7 @@ export function DireitoSite() {
           <div className={styles.sphereStage}><KnowledgeSphere className={styles.sphere} /><span className={styles.sphereCaption}>Explore as conexões com o cursor</span></div>
         </div>
         <div className={styles.featureGrid}>
-          <article><div className={styles.featureCopy}><h3>Referências verificáveis</h3><p>Uma explicação deve permitir voltar à fonte e ao trecho que a sustenta.</p></div><div className={styles.referenceVisual} aria-hidden="true"><div><strong>FONTE</strong><span>Origem preservada</span></div></div></article>
+          <article><div className={styles.featureCopy}><h3>Referências verificáveis</h3><p>Toda explicação deve permitir voltar à fonte e ao trecho que a fundamenta.</p></div><div className={styles.referenceVisual} aria-hidden="true"><div><strong>FONTE</strong><span>Origem preservada</span></div></div></article>
           <article><div className={styles.featureCopy}><h3>Contexto em camadas</h3><p>Fonte, documento e evidência. Cada parte mantém o seu lugar na orientação.</p></div><div className={styles.layersVisual} aria-hidden="true"><div className={styles.isoGrid} /><span>Fonte</span><span>Documento</span><span>Trecho</span></div></article>
           <article><div className={styles.featureCopy}><h3>Clareza em cada etapa</h3><p>Entenda o caminho entre sua pergunta e as referências apresentadas.</p><span className={styles.featureAccent}>perguntar → conferir</span></div><div className={styles.trackVisual} aria-hidden="true">{Array.from({ length: 7 }, (_, index) => <span key={index}><i /></span>)}</div></article>
         </div>
