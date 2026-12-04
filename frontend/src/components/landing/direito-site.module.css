@@ -42,7 +42,7 @@
 .modeToggle button[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
 .morphContent { position: relative; width: 100%; min-height: 330px; margin-top: 26px; isolation: isolate; }
 .morphContent > div { display: flow-root; }
-.morphContent p { margin-bottom: 24px; font-size: clamp(18px,1.5vw,23px); line-height: 1.55; letter-spacing: -.025em; color: #a3a69b; }
+.morphContent p { margin-bottom: 24px; font-size: clamp(18px,1.5vw,23px); line-height: 1.55; letter-spacing: -.005em; color: #a3a69b; }
 .phraseSlot { display: inline-block; position: relative; white-space: nowrap; }
 .phrase { display: inline-block; position: relative; z-index: 2; color: var(--ink); font: inherit; letter-spacing: inherit; transition: transform .9s cubic-bezier(.65,0,.2,1), background .45s, box-shadow .45s; }
 .connector { transition: opacity .35s; }
@@ -64,17 +64,17 @@
 .knowledgeTop { display: grid; grid-template-columns: 1fr 1.2fr; min-height: 540px; }
 .knowledgeCopy { align-self: center; padding: 36px 32px; }
 .knowledgeCopy h3 { font-size: clamp(40px, 4vw, 60px); line-height: 1.06; }
-.knowledgeCopy p { max-width: 330px; margin-top: 24px; color: var(--muted); font-size: 16px; line-height: 1.35; letter-spacing: -.04em; }
-.smallCaption { display: block; margin-top: 34px; color: #b5b8ac; font-family: var(--font-geist-mono), monospace; font-size: 9px; letter-spacing: .06em; }
+.knowledgeCopy p { max-width: 330px; margin-top: 24px; color: var(--muted); font-size: 16px; line-height: 1.5; letter-spacing: -.005em; }
+.smallCaption { display: block; margin-top: 34px; color: #b5b8ac; font-family: var(--font-geist-mono), monospace; font-size: 11px; letter-spacing: .06em; }
 .sphereStage { position: relative; min-width: 0; }
 .sphere { display: block; width: 100%; height: 100%; min-height: 540px; touch-action: pan-y; }
-.sphereCaption { position: absolute; bottom: 20px; right: 30px; color: #777b6e; font-family: var(--font-geist-mono), monospace; font-size: 9px; pointer-events: none; }
+.sphereCaption { position: absolute; bottom: 20px; right: 30px; color: #777b6e; font-family: var(--font-geist-mono), monospace; font-size: 11px; pointer-events: none; }
 .featureGrid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); border-top: 1px solid var(--line); }
 .featureGrid article { display: flex; flex-direction: column; min-height: 400px; overflow: hidden; }
 .featureGrid article + article { border-left: 1px solid var(--line); }
 .featureCopy { padding: 32px 30px; }
 .featureCopy h3 { font-size: clamp(22px, 2.05vw, 30px); line-height: 1.15; }
-.featureCopy p { max-width: 310px; margin-top: 14px; color: var(--muted); font-size: 15px; line-height: 1.35; letter-spacing: -.035em; }
+.featureCopy p { max-width: 310px; margin-top: 14px; color: var(--muted); font-size: 15px; line-height: 1.5; letter-spacing: -.005em; }
 .referenceVisual { display: grid; place-items: center; margin: auto 7px 7px; min-height: 184px; background: repeating-linear-gradient(90deg,#fffe54 0 10%,#e2e447 10% 20%,#c2c536 20% 30%); background-size: 200% 100%; color: #10110f; animation: colorShift 8s ease-in-out infinite alternate; }
 .referenceVisual > div { text-align: center; }
 .referenceVisual strong { display: block; font-family: var(--pixel); font-size: 48px; font-weight: 400; }
@@ -94,7 +94,7 @@
 .trackVisual > span:nth-child(3n) i { animation-delay: -1s; width: 19%; }
 .architecture { padding-bottom: 100px; }
 .sectionHeading { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; margin-bottom: 58px; }
-.sectionHeading > p { max-width: 500px; color: var(--muted); font-size: 19px; line-height: 1.4; letter-spacing: -.025em; }
+.sectionHeading > p { max-width: 500px; color: var(--muted); font-size: 19px; line-height: 1.5; letter-spacing: -.005em; }
 .architectureLayout { display: grid; grid-template-columns: 1.45fr 1fr; border: 1px solid var(--line); }
 .blueprint { position: relative; padding: 24px 40px 32px; background-image: radial-gradient(#30332b .6px,transparent .6px); background-size: 16px 16px; }
 .diagramLabel { display: flex; justify-content: space-between; color: var(--muted); font-family: var(--font-geist-mono),monospace; font-size: 10px; letter-spacing: .08em; margin-bottom: 30px; }
@@ -113,12 +113,12 @@
 .domainNodes { position: relative; display: grid; grid-template-columns: repeat(3,1fr); gap: 8px; }
 .domainNodes > div { padding: 15px 8px; border: 1px solid #484e3a; background: #10110f; text-align: center; }
 .domainNodes b { display: block; color: var(--accent); font: 10px var(--font-geist-mono),monospace; }
-.domainNodes small { display: block; margin-top: 7px; color: var(--muted); font-size: 10px; }
+.domainNodes small { display: block; margin-top: 7px; color: var(--muted); font-size: 11px; }
 .plannedLane { position: relative; margin-top: 27px; padding-top: 25px; border-top: 1px dashed #4c5144; }
 .plannedLane .archNode { border-style: dashed; }
 .archNode em { grid-column: 2; color: #b6bea5; font: normal 9px var(--font-geist-mono),monospace; letter-spacing: .06em; margin-top: 7px; }
 .architectureDetail { padding: 32px; border-left: 1px solid var(--line); }
-.eyebrow { display: block; color: var(--muted); font: 10px var(--font-geist-mono),monospace; letter-spacing: .07em; }
+.eyebrow { display: block; color: var(--muted); font: 11px var(--font-geist-mono),monospace; letter-spacing: .07em; }
 .layerTabs { margin: 23px 0 40px; }
 .layerTabs button { display: grid; grid-template-columns: 23px 1fr auto; gap: 9px; width: 100%; padding: 17px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; color: var(--muted); text-align: left; font: 11px var(--font-geist-mono),monospace; }
 .layerTabs button[aria-pressed="true"] { color: var(--accent); }
@@ -128,7 +128,7 @@
 .layerDescription h3 { margin-top: 13px; font-size: 29px; line-height: 1.15; }
 .layerDescription p { margin-top: 18px; color: var(--muted); font-size: 15px; line-height: 1.6; }
 .layerDescription code { display: block; margin-top: 23px; color: #c4cbb4; font: 10px/1.7 var(--font-geist-mono),monospace; }
-.legend { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 40px; color: var(--muted); font-size: 10px; }
+.legend { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 40px; color: var(--muted); font-size: 12px; }
 .legend span { display: flex; align-items: center; gap: 6px; }
 .legend i { width: 12px; height: 12px; border: 1px solid var(--accent); }
 .legend span:last-child i { border-style: dashed; border-color: var(--muted); }
@@ -192,7 +192,7 @@
   .heroVisual { width: min(100%,460px); min-height: 390px; justify-self: center; }
   .modeToggle { margin-top: 35px; }
   .morphContent { width: 100%; min-height: 360px; }
-  .morphContent p { font-size: 19px; line-height: 1.5; letter-spacing: -.035em; }
+  .morphContent p { font-size: 19px; line-height: 1.5; letter-spacing: -.005em; }
   .heroVisual { margin-bottom: -20px; }
   .actions { flex-wrap: wrap; gap: 12px; }
   .actions a { font-size: 12px; gap: 14px; padding: 12px; }
