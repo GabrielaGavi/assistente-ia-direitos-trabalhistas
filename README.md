@@ -11,7 +11,7 @@
 ![ODS 8](https://img.shields.io/badge/ODS_8-Trabalho_Decente-A21942?style=for-the-badge)
 
 <p align="center">
-  <strong>Democratizando o acesso à informação trabalhista no Brasil por meio de Inteligência Artificial generativa e Recuperação Aumentada de Informação (RAG).</strong>
+  <strong>Democratizando o acesso à informação trabalhista no Brasil por meio de Inteligência Artificial generativa e Recuperação Aumentada de Informação (RAG), com respostas em linguagem simples e fontes oficiais.</strong>
 </p>
 
 [Sobre o Projeto](#-sobre-o-projeto) •
