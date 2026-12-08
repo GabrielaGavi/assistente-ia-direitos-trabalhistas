@@ -1,0 +1,4 @@
+docs/fontes-legais/raw/*.html -text
+docs/fontes-legais/*.json text eol=lf
+docs/fontes-legais/normalized/*.md text eol=lf
+docs/fontes-legais/chunks/*.jsonl text eol=lf

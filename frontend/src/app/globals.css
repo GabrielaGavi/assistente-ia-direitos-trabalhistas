@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Geist Pixel";
+  src: url("/fonts/geist-pixel.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --void: #10110f;
+  --surface: #171915;
+  --surface-raised: #1e211c;
+  --paper: #f6f4ed;
+  --mist: #ddded7;
+  --fog: #9b9f94;
+  --hairline: rgba(246, 244, 237, .12);
+  --signal: #fffe54;
+  --signal-ink: #1a1a1c;
+  --system: #9fd9bf;
+  --font-sans: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+  --font-mono: var(--font-geist-mono), monospace;
+}
+
+* { box-sizing: border-box; }
+html { background: var(--void); }
+body { margin: 0; background: var(--void); color: var(--paper); font-family: var(--font-sans); }
+button, input, textarea { font: inherit; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--signal); outline-offset: 4px; }
+::selection { background: var(--signal); color: var(--signal-ink); }
+.chatLoading { display: grid; height: 100dvh; place-items: center; color: var(--fog); font: 12px var(--font-mono); }

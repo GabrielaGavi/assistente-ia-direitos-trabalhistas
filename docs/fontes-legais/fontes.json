@@ -1,0 +1,200 @@
+[
+  {
+    "id": "cf",
+    "norma": "Constituição da República Federativa do Brasil de 1988",
+    "numero_ano": "CF/1988",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+    "tema": "outros",
+    "publicacao_dou": "1988-10-05",
+    "artigos_mvp": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11"
+    ]
+  },
+  {
+    "id": "clt",
+    "norma": "Consolidação das Leis do Trabalho",
+    "numero_ano": "5.452/1943",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-5452-1-maio-1943-415500-normaatualizada-pe.html",
+    "tema": "outros",
+    "publicacao_dou": "1943-08-09",
+    "artigos_mvp": [
+      "58",
+      "58-A",
+      "59",
+      "59-A",
+      "59-B",
+      "66",
+      "67",
+      "71",
+      "73",
+      "129",
+      "130",
+      "131",
+      "133",
+      "134",
+      "135",
+      "136",
+      "137",
+      "139",
+      "142",
+      "143",
+      "145",
+      "146",
+      "147",
+      "477",
+      "479",
+      "480",
+      "482",
+      "483",
+      "484-A",
+      "487",
+      "488"
+    ]
+  },
+  {
+    "id": "reforma",
+    "norma": "Lei nº 13.467, de 13 de julho de 2017",
+    "numero_ano": "13.467/2017",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/2017/lei-13467-13-julho-2017-785204-normaatualizada-pl.html",
+    "tema": "outros",
+    "publicacao_dou": "2017-07-14",
+    "artigos_mvp": []
+  },
+  {
+    "id": "fgts",
+    "norma": "Lei nº 8.036, de 11 de maio de 1990",
+    "numero_ano": "8.036/1990",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8036-11-maio-1990-365155-normaatualizada-pl.html",
+    "tema": "fgts",
+    "publicacao_dou": "1990-05-14",
+    "artigos_mvp": [
+      "1",
+      "15",
+      "18",
+      "20"
+    ]
+  },
+  {
+    "id": "decimo-terceiro",
+    "norma": "Lei nº 4.090, de 13 de julho de 1962",
+    "numero_ano": "4.090/1962",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4090-13-julho-1962-353863-normaatualizada-pl.html",
+    "tema": "13o",
+    "publicacao_dou": "1962-07-26",
+    "artigos_mvp": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "pagamento-13",
+    "norma": "Lei nº 4.749, de 12 de agosto de 1965",
+    "numero_ano": "4.749/1965",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/1960-1969/lei-4749-12-agosto-1965-377862-publicacaooriginal-1-pl.html",
+    "tema": "13o",
+    "publicacao_dou": "1965-08-13",
+    "artigos_mvp": [
+      "1",
+      "2",
+      "3"
+    ]
+  },
+  {
+    "id": "aviso-previo",
+    "norma": "Lei nº 12.506, de 11 de outubro de 2011",
+    "numero_ano": "12.506/2011",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/2011/lei-12506-11-outubro-2011-611572-publicacaooriginal-133781-pl.html",
+    "tema": "aviso_previo",
+    "publicacao_dou": "2011-10-13",
+    "artigos_mvp": [
+      "1"
+    ]
+  },
+  {
+    "id": "repouso",
+    "norma": "Lei nº 605, de 5 de janeiro de 1949",
+    "numero_ano": "605/1949",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/1940-1949/lei-605-5-janeiro-1949-367115-normaatualizada-pl.html",
+    "tema": "jornada",
+    "publicacao_dou": "1949-01-14",
+    "artigos_mvp": [
+      "1",
+      "6",
+      "7",
+      "8",
+      "9"
+    ]
+  },
+  {
+    "id": "contribuicao-fgts",
+    "norma": "Lei Complementar nº 110, de 29 de junho de 2001",
+    "numero_ano": "110/2001",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/leicom/2001/leicomplementar-110-29-junho-2001-334547-normaatualizada-pl.html",
+    "tema": "fgts",
+    "publicacao_dou": "2001-06-30",
+    "artigos_mvp": []
+  },
+  {
+    "id": "seguro-desemprego",
+    "norma": "Lei nº 7.998, de 11 de janeiro de 1990",
+    "numero_ano": "7.998/1990",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-7998-11-janeiro-1990-366029-normaatualizada-pl.html",
+    "tema": "rescisao",
+    "publicacao_dou": "1990-01-12",
+    "artigos_mvp": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "7",
+      "8"
+    ]
+  },
+  {
+    "id": "domesticos",
+    "norma": "Lei Complementar nº 150, de 1º de junho de 2015",
+    "numero_ano": "150/2015",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/leicom/2015/leicomplementar-150-1-junho-2015-780907-normaatualizada-pl.html",
+    "tema": "outros",
+    "publicacao_dou": "2015-06-02",
+    "artigos_mvp": [
+      "1",
+      "2",
+      "10",
+      "12",
+      "13",
+      "17",
+      "19",
+      "21",
+      "22",
+      "23",
+      "26"
+    ]
+  },
+  {
+    "id": "estagio",
+    "norma": "Lei nº 11.788, de 25 de setembro de 2008",
+    "numero_ano": "11.788/2008",
+    "url_oficial": "https://www2.camara.leg.br/legin/fed/lei/2008/lei-11788-25-setembro-2008-581200-normaatualizada-pl.html",
+    "tema": "outros",
+    "publicacao_dou": "2008-09-26",
+    "artigos_mvp": [
+      "1",
+      "3",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14"
+    ]
+  }
+]
